@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Vida com Deus</title>
+
+  <!-- Bootstrap e Ícones -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+
+  <!-- AOS (animações) -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css"/>
+
+  <style>
+    :root{
+      --azul:#003366;
+      --dourado:#ffd700;
+      --texto:#333;
+      --bg:#f8f9fb;
+    }
+    body{ font-family:'Poppins',sans-serif; color:var(--texto); background:var(--bg); line-height:1.7; }
+    h1,h2,h3{ font-family:'Playfair Display',serif; font-weight:700; letter-spacing:.5px; }
+    .versiculo{ font-family:'Great Vibes',cursive; font-size:1.8rem; color:var(--dourado); }
+
+    header{ background:linear-gradient(135deg, #003366, #0055a5); color:#fff; }
+    header .nav-link{ color:#fff !important; font-weight:600; margin:0 .6rem; }
+    header .nav-link:focus{ outline:2px dashed #fff; outline-offset:2px; }
+
+    .hero{
+      background:url('img/cross-background.jpg') center/cover no-repeat;
+      min-height:90vh; display:flex; align-items:center; justify-content:center; text-align:center; color:#fff;
+    }
+    .hero h1{ font-size:3.2rem; text-shadow:2px 2px 6px rgba(0,0,0,.45); }
+
+    .btn-round{ border-radius:50px; padding:.8rem 1.4rem; font-weight:600; }
+    .card-custom{ border-radius:20px; box-shadow:0 8px 24px rgba(0,0,0,.08); transition:transform .3s; background:#fff; }
+    .card-custom:hover{ transform:translateY(-8px); }
+
+    .alto-contraste{ background:#474646 !important; color:#fff !important; }
+    .alto-contraste a{ color:#ffe100 !important; }
+    .alto-contraste .card-custom{ background:#111 !important; color:#fff !important; box-shadow:none; border:1px solid #333; }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header class="p-4 sticky-top shadow">
+    <nav class="container d-flex justify-content-between align-items-center" aria-label="Menu principal">
+      <h1 class="h3 m-0">Vida com Deus</h1>
+
+      <ul class="nav" role="menubar">
+        <li class="nav-item" role="none"><a class="nav-link" href="#inicio" role="menuitem">Início</a></li>
+        <li class="nav-item" role="none"><a class="nav-link" href="#reflexoes" role="menuitem">Reflexões</a></li>
+        <li class="nav-item" role="none"><a class="nav-link" href="#galeria" role="menuitem">Galeria</a></li>
+        <li class="nav-item" role="none"><a class="nav-link" href="#contato" role="menuitem">Contato</a></li>
+      </ul>
+
+      <!-- Acessibilidade -->
+      <div id="acessibilidade" class="d-flex gap-2 align-items-center" aria-label="Ferramentas de acessibilidade">
+        <button id="aumentar-fonte" class="btn btn-light btn-sm" aria-label="Aumentar fonte">A+</button>
+        <button id="diminuir-fonte" class="btn btn-light btn-sm" aria-label="Diminuir fonte">A-</button>
+        <button id="alterna-contraste" class="btn btn-warning btn-sm" aria-label="Alternar alto contraste">
+          <i class="bi bi-shadows" aria-hidden="true"></i><span class="visually-hidden">Alto contraste</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section id="inicio" class="hero" aria-label="Seção inicial" data-aos="fade-up">
+    <div>
+      <h1>"Eu sou o caminho, a verdade e a vida"</h1>
+      <p class="mt-3 versiculo" id="versiculo-dia" aria-live="polite"></p>
+      <a href="#reflexoes" class="btn btn-warning btn-lg btn-round mt-4">Conhecer mais</a>
+    </div>
+  </section>
+
+  <!-- Reflexões -->
+  <section id="reflexoes" class="container py-5" aria-label="Reflexões" data-aos="fade-up">
+    <h2 class="text-center mb-5">Reflexões</h2>
+    <div class="row g-4">
+      <div class="col-md-4" data-aos="zoom-in">
+        <div class="card-custom p-4 h-100">
+          <i class="bi bi-book fs-1"></i>
+          <h3 class="h5 mt-3">Palavra do Dia</h3>
+          <p>Versículos que renovam a fé diariamente.</p>
+        </div>
+      </div>
+      <div class="col-md-4" data-aos="zoom-in" data-aos-delay="150">
+        <div class="card-custom p-4 h-100">
+          <i class="bi bi-heart fs-1"></i>
+          <h3 class="h5 mt-3">Amor ao Próximo</h3>
+          <p>Viva a essência do evangelho no cotidiano.</p>
+        </div>
+      </div>
+      <div class="col-md-4" data-aos="zoom-in" data-aos-delay="300">
+        <div class="card-custom p-4 h-100">
+          <i class="bi bi-sun fs-1"></i>
+          <h3 class="h5 mt-3">Esperança</h3>
+          <p>Encontre paz confiando em Deus.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Galeria -->
+  <section id="galeria" class="py-5 bg-light" aria-label="Galeria inspiradora" data-aos="fade-up">
+    <h2 class="text-center mb-5">Galeria Inspiradora</h2>
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-3" data-aos="flip-left">
+          <img src="img/foto1.jpeg" alt="Imagem inspiradora 1" class="img-fluid rounded-4 shadow">
+        </div>
+        <div class="col-md-3" data-aos="flip-left" data-aos-delay="100">
+          <img src="img/foto2.jpeg" alt="Imagem inspiradora 2" class="img-fluid rounded-4 shadow">
+        </div>
+        <div class="col-md-3" data-aos="flip-left" data-aos-delay="200">
+          <img src="img/foto3.jpeg" alt="Imagem inspiradora 3" class="img-fluid rounded-4 shadow">
+        </div>
+        <div class="col-md-3" data-aos="flip-left" data-aos-delay="300">
+          <img src="img/foto4.jpeg" alt="Imagem inspiradora 4" class="img-fluid rounded-4 shadow">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contato -->
+  <section id="contato" class="container py-5" aria-label="Formulário de contato" data-aos="fade-up">
+    <h2 class="text-center mb-4">Entre em Contato</h2>
+    <form class="col-md-8 mx-auto card-custom p-4" novalidate>
+      <div class="mb-3">
+        <label for="nome" class="form-label">Nome</label>
+        <input type="text" class="form-control" id="nome" placeholder="Digite seu nome completo" required>
+      </div>
+      <div class="mb-3">
+        <label for="email" class="form-label">Email</label>
+        <input type="email" class="form-control" id="email" placeholder="Digite seu email" required>
+      </div>
+      <div class="mb-3">
+        <label for="mensagem" class="form-label">Mensagem</label>
+        <textarea class="form-control" id="mensagem" rows="4" placeholder="Escreva sua mensagem" required></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary btn-round">Enviar</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center p-4" aria-label="Rodapé">
+    <p>Siga nossas redes:</p>
+    <p aria-label="Ícones de redes sociais">
+      <i class="bi bi-whatsapp fs-3 mx-2" aria-hidden="true"></i>
+      <i class="bi bi-instagram fs-3 mx-2" aria-hidden="true"></i>
+      <i class="bi bi-facebook fs-3 mx-2" aria-hidden="true"></i>
+    </p>
+    <p class="mt-3">© 2025 Vida com Deus - Todos os direitos reservados</p>
+  </footer>
+
+  <!-- JS -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>AOS.init({ once:true, duration:700, easing:'ease-out-cubic' });</script>
+  <script src="script.js"></script>
+</body>
+</html>
